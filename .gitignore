@@ -1,0 +1,48 @@
+# common
+# Operating systems
+Thumbs.db
+desktop.ini
+.DS_Store
+# Editors
+.idea/
+.vs/
+*.swp
+# Environment files (the example file is shared)
+.env
+.env.*
+!.env.example
+# Logs
+*.log
+logs/
+
+# cpp
+# Source: github/gitignore C++.gitignore + CMake.gitignore (kept: build output, caches)
+*.d
+*.o
+*.obj
+*.gch
+*.pch
+*.ilk
+*.pdb
+*.so
+*.so.*
+*.dylib
+*.dll
+*.a
+*.lib
+*.exe
+*.out
+*.app
+[Bb]uild/
+[Bb]uild-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CMakeUserPresets.json
+_deps/
+vcpkg_installed/
+Testing/
+.cache/

@@ -1,0 +1,22 @@
+# Line endings: LF in the repository and in every working copy,
+# whatever core.autocrlf says on the machine.
+* text=auto eol=lf
+
+# Windows scripts need CRLF to run correctly.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary files: never converted, never diffed as text.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.pptx binary
+*.docx binary
+*.xlsx binary
+*.zip binary
+*.mdf binary
+*.ldf binary
+*.bak binary
